@@ -1,0 +1,16 @@
+# Extensiones de Visual Studio
+.vs/
+.vscode/
+
+# Carpetas de compilación (Binarios)
+bin/
+obj/
+
+# Archivos de usuario y temporales
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Configuración local (opcional, si tiene passwords)
+appsettings.Development.json
